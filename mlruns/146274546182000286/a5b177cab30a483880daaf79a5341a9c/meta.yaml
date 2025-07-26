@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/146274546182000286/a5b177cab30a483880daaf79a5341a9c/artifacts
+end_time: 1753292716870
+entry_point_name: ''
+experiment_id: '146274546182000286'
+lifecycle_stage: active
+run_id: a5b177cab30a483880daaf79a5341a9c
+run_name: RF_RandomSearch_Tuning
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753292633958
+status: 3
+tags: []
+user_id: Manu
